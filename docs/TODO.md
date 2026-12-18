@@ -32,7 +32,7 @@ version: 1.3.0
       `WakaLoader` against `WAKA_DATA_DIR` (default `../waka-data`) and
       prints a one-line summary of counts loaded
 - [x] CI pipeline (`.github/workflows/{pytest,ruff,pyright,complexipy}.yaml`):
-      runs on push and PR-close against `main`, gating on `make test_all`,
+      runs on PRs and pushes to `main`, gating on `make test_all`,
       `make ruff`, `make type_check`, `make complexity` respectively
 - [x] Quality collector (`src/mtqb/quality_collector.py`) — ruff + pyright +
       pytest + complexipy + jscpd → `QualitySnapshot` (model in
