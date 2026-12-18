@@ -1,7 +1,7 @@
 ### Added
 
 - CI pipeline: `.github/workflows/pytest.yaml`, `ruff.yaml`, `pyright.yaml`,
-  `complexipy.yaml` — run on push and on PR-close against `main` (plus a
+  `complexipy.yaml` — run on PRs against `main` and on push to `main` (plus a
   weekly schedule and manual dispatch), gating on `make test_all`,
   `make ruff`, `make type_check`, `make complexity` respectively. Only
   CodeQL ran in CI before this.
